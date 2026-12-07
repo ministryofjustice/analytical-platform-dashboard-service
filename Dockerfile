@@ -5,7 +5,7 @@ FROM ghcr.io/astral-sh/uv:0.13.8@sha256:5cc1805e2426484abca4ad46ea783bab281fdb22
 
 ##### BUILD PYTHON
 
-FROM docker.io/library/ubuntu:24.04@sha256:fe81560990fae86dc4743202b2cb4d3df98d0bcf949173cecef15ce1127ef852 AS build-python
+FROM docker.io/library/ubuntu:24.04@sha256:168a88cc61bdd95c8f871e3903d4e0a525e340c2b28a70dadd6d1503ecc7c391 AS build-python
 
 SHELL ["/bin/bash", "-e", "-u", "-o", "pipefail", "-c", "-x"]
 
@@ -60,7 +60,7 @@ EOF
 
 ##### FINAL
 
-FROM docker.io/library/ubuntu:24.04@sha256:fe81560990fae86dc4743202b2cb4d3df98d0bcf949173cecef15ce1127ef852 AS runtime
+FROM docker.io/library/ubuntu:24.04@sha256:168a88cc61bdd95c8f871e3903d4e0a525e340c2b28a70dadd6d1503ecc7c391 AS runtime
 
 LABEL org.opencontainers.image.vendor="Ministry of Justice" \
       org.opencontainers.image.authors="Analytical Platform (analytical-platform@digital.justice.gov.uk)" \
@@ -120,6 +120,13 @@ apt-get install --quiet --yes \
     gzip=1.12-1ubuntu3.2 \
     perl-base=5.38.2-3.2ubuntu0.7 \
     libattr1=1:2.5.2-1ubuntu0.1 \
+    bsdutils=1:2.39.3-9ubuntu6.7 \
+    libblkid1=2.39.3-9ubuntu6.7 \
+    libmount1=2.39.3-9ubuntu6.7 \
+    libsmartcols1=2.39.3-9ubuntu6.7 \
+    libuuid1=2.39.3-9ubuntu6.7 \
+    mount=2.39.3-9ubuntu6.7 \
+    util-linux=2.39.3-9ubuntu6.7 \
     ca-certificates
 apt-get clean --yes
 rm -rf /var/lib/apt/lists/* /tmp/* /var/tmp/*
