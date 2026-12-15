@@ -127,6 +127,9 @@ apt-get install --quiet --yes \
     libuuid1=2.39.3-9ubuntu6.7 \
     mount=2.39.3-9ubuntu6.7 \
     util-linux=2.39.3-9ubuntu6.7 \
+    gcc-14-base=14.2.0-4ubuntu2~24.04.2 \
+    libgcc-s1=14.2.0-4ubuntu2~24.04.2 \
+    libstdc++6=14.2.0-4ubuntu2~24.04.2 \
     ca-certificates
 apt-get clean --yes
 rm -rf /var/lib/apt/lists/* /tmp/* /var/tmp/*
