@@ -13,8 +13,8 @@
     "govuk-frontend": "6.6.0"
   },
   "devDependencies": {
-    "prettier": "3.9.10",
-    "sass": "1.107.1"
+    "prettier": "3.10.2",
+    "sass": "1.109.0"
   },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
