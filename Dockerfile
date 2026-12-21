@@ -118,7 +118,9 @@ apt-get install --quiet --yes \
     ncurses-base=6.4+20240113-1ubuntu2.2 \
     ncurses-bin=6.4+20240113-1ubuntu2.2 \
     gzip=1.12-1ubuntu3.2 \
-    perl-base=5.38.2-3.2ubuntu0.7 \
+    perl-base=5.38.2-3.2ubuntu0.9 \
+    login=1:4.13+dfsg1-4ubuntu3.4 \
+    passwd=1:4.13+dfsg1-4ubuntu3.4 \
     libattr1=1:2.5.2-1ubuntu0.1 \
     bsdutils=1:2.39.3-9ubuntu6.7 \
     libblkid1=2.39.3-9ubuntu6.7 \
