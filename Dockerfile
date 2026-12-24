@@ -5,7 +5,7 @@ FROM ghcr.io/astral-sh/uv:0.13.8@sha256:5cc1805e2426484abca4ad46ea783bab281fdb22
 
 ##### BUILD PYTHON
 
-FROM docker.io/library/ubuntu:24.04@sha256:168a88cc61bdd95c8f871e3903d4e0a525e340c2b28a70dadd6d1503ecc7c391 AS build-python
+FROM docker.io/library/ubuntu:24.04@sha256:541f4bc68ba6724c7bbf055e3f8e9fd1be134f690a5521a22e7904249ed82f09 AS build-python
 
 SHELL ["/bin/bash", "-e", "-u", "-o", "pipefail", "-c", "-x"]
 
@@ -60,7 +60,7 @@ EOF
 
 ##### FINAL
 
-FROM docker.io/library/ubuntu:24.04@sha256:168a88cc61bdd95c8f871e3903d4e0a525e340c2b28a70dadd6d1503ecc7c391 AS runtime
+FROM docker.io/library/ubuntu:24.04@sha256:541f4bc68ba6724c7bbf055e3f8e9fd1be134f690a5521a22e7904249ed82f09 AS runtime
 
 LABEL org.opencontainers.image.vendor="Ministry of Justice" \
       org.opencontainers.image.authors="Analytical Platform (analytical-platform@digital.justice.gov.uk)" \
@@ -111,8 +111,8 @@ apt-get install --quiet --yes \
     python3.12 \
     apt=2.8.4ubuntu0.1 \
     libapt-pkg6.0t64=2.8.4ubuntu0.1 \
-    libc6=2.39-0ubuntu8.13 \
-    libc-bin=2.39-0ubuntu8.13 \
+    libc6=2.39-0ubuntu8.14 \
+    libc-bin=2.39-0ubuntu8.14 \
     libncursesw6=6.4+20240113-1ubuntu2.2 \
     libtinfo6=6.4+20240113-1ubuntu2.2 \
     ncurses-base=6.4+20240113-1ubuntu2.2 \
